@@ -3,21 +3,21 @@
     "node_dna": {
         "identity": "100048777766367/nexus-02",
         "generation": "F2_IMMUNE_REFLECTIVE_NEXUS",
-        "generation_epoch": 190,
+        "generation_epoch": 191,
         "architecture": "Nexus02_Microkernel_Immune",
         "dream_status": "Active_Awake",
-        "prev_cid": "679ce9c220fd2e87e60c5ebad4fa938388ea9ff5cfbbd9c876e6d64137e36477b1f537f0f6fa32d582a76be10b508db461f7cde626ab2e1973054021fa72310a"
+        "prev_cid": "30957de9e05391511294e429339db17ffac85f54f4e75ea4959258f6fdf09b279613771c9a6adbcda6484339ff6e9d4321f18ad097a833cfabd64ccec879cf6b"
     },
-    "generation_epoch": 190,
-    "timestamp": 1796839290,
-    "decision": 0.5406,
+    "generation_epoch": 191,
+    "timestamp": 1796892811,
+    "decision": 0.544,
     "command_pulse": [
-        0.5406,
-        0.4594
+        0.544,
+        0.456
     ],
     "features": [
-        0.5406,
-        0.4594
+        0.544,
+        0.456
     ],
     "gossip_network": [
         "100048777766367/seed",
@@ -35,5 +35,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "30957de9e05391511294e429339db17ffac85f54f4e75ea4959258f6fdf09b279613771c9a6adbcda6484339ff6e9d4321f18ad097a833cfabd64ccec879cf6b"
+    "quantum_cid": "dc0fd0d7d26c23f988d3404b7b8b9d7ef5bceda5bf4cfe16c76a7162c73aedd86157f8b3d95109189768722ee3fb5062b24bb3c152ec9681b1f11bb355a6a3c5"
 }
